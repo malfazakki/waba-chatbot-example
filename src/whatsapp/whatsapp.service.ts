@@ -1,4 +1,3 @@
-// src/whatsapp/whatsapp.service.ts
 import { Injectable, Logger } from '@nestjs/common';
 import { WhatsAppMessage, WhatsAppWebhookPayload } from './whatsapp.types';
 
